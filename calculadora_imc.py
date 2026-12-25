@@ -19,3 +19,14 @@ print("\n--- Resultados ---")
 print(f"Nombre: {nombre} {apellido_paterno} {apellido_materno}")
 print(f"Edad: {edad} años")
 print(f"Tu IMC es: {imc:.2f}")
+# Clasificación del IMC
+if imc < 18.5:
+    categoria = "Bajo peso"
+elif imc < 25:
+    categoria = "Peso normal"
+elif imc < 30:
+    categoria = "Sobrepeso"
+else:
+    categoria = "Obesidad"
+
+print(f"Categoría: {categoria}")
